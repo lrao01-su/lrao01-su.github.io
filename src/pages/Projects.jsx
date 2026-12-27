@@ -7,20 +7,20 @@ function Projects() {
   const projects = [
     {
       title: "Robots Underfoot",
-      subtitle: "A VR testbed for human–robot interaction",
-      problem: "How do people adapt their movement when a moving robot shares the space in which they are performing a task?",
-      approach: "Built the virtual room and robot motion in Unity as part of a Cornell Tech research team. Implemented waypoint navigation and raycast-based proximity slowdown within a shared task environment.",
+      subtitle: "Cornell Tech Specialization Project • VR human–robot interaction",
+      problem: "How do people navigate a shared space and adjust their movement when a robot moves nearby while they complete a physical task?",
+      approach: "Built the immersive Unity room and robot behavior for a year-long Cornell Tech research project. Developed cyclic waypoint movement, smooth rotations, and configurable raycast-based proximity slowdown, enabling repeatable interactions during a box-to-shelf task.",
       impact: [
         "Built and configured the shared virtual room and robot geometry",
         "Implemented smooth waypoint navigation and proximity-based speed changes",
         "A repeatable VR testbed designed to observe human movement around robots"
       ],
-      technologies: ["Unity", "C#", "VR", "Human–Robot Interaction", "Simulation"],
+      technologies: ["Unity", "C#", "XR Interaction Toolkit", "OpenXR", "Human–Robot Interaction", "Simulation"],
       relevance: ["Research Engineering", "Human Factors"],
       caseStudy: "#/projects/robots-underfoot",
-      image: "/robots-underfoot-diagram.svg",
-      imageAlt: "Conceptual diagram of a human task route crossing a robot route in a virtual room",
-      featured: true,
+      image: "/robots-underfoot-task.jpg",
+      imagePosition: "object-center",
+      imageAlt: "Actual VR scene showing a blue robot near a doorway, boxes, target shelving, and virtual hands",
       year: "2023"
     },
     {
@@ -225,7 +225,7 @@ function Projects() {
                     className="block overflow-hidden border-b border-gray-200 dark:border-[#30363D]"
                     aria-label={`Open ${project.title}`}
                   >
-                    <img src={project.image} alt={project.imageAlt} className="w-full aspect-[16/7] object-cover object-top transition-transform duration-300 hover:scale-[1.01]" />
+                    <img src={project.image} alt={project.imageAlt} className={`w-full aspect-[16/7] object-cover ${project.imagePosition || "object-top"} transition-transform duration-300 hover:scale-[1.01]`} />
                   </a>
                 )}
                 <div className="p-6 lg:p-7">

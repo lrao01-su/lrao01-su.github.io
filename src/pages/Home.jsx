@@ -6,11 +6,11 @@ function Home() {
   const featuredProjects = [
     {
       title: "Robots Underfoot",
-      hook: "A VR testbed for people and robots sharing physical space",
+      hook: "Cornell Tech Specialization Project • 2023",
       metric: "Unity + C#",
       metricLabel: "research simulation",
-      description: "Built the Unity room and scripted robot navigation for a Cornell Tech team project exploring human movement during a repeatable shared-space task.",
-      technologies: ["Unity", "C#", "VR", "Simulation"],
+      description: "Built an immersive Unity testbed for a year-long Cornell Tech research project, including the virtual room, robot geometry, waypoint navigation, and configurable proximity response.",
+      technologies: ["Unity", "C#", "XR Interaction Toolkit", "OpenXR"],
       relevance: ["Research Engineering", "Human Factors"],
       caseStudy: "#/projects/robots-underfoot",
       linkLabel: "View case study",
