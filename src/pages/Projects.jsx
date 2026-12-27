@@ -6,6 +6,24 @@ function Projects() {
 
   const projects = [
     {
+      title: "Robots Underfoot",
+      subtitle: "A VR testbed for human–robot interaction",
+      problem: "How do people adapt their movement when a moving robot shares the space in which they are performing a task?",
+      approach: "Built the virtual room and robot motion in Unity as part of a Cornell Tech research team. Implemented waypoint navigation and raycast-based proximity slowdown within a shared task environment.",
+      impact: [
+        "Built and configured the shared virtual room and robot geometry",
+        "Implemented smooth waypoint navigation and proximity-based speed changes",
+        "A repeatable VR testbed designed to observe human movement around robots"
+      ],
+      technologies: ["Unity", "C#", "VR", "Human–Robot Interaction", "Simulation"],
+      relevance: ["Research Engineering", "Human Factors"],
+      caseStudy: "#/projects/robots-underfoot",
+      image: "/robots-underfoot-diagram.svg",
+      imageAlt: "Conceptual diagram of a human task route crossing a robot route in a virtual room",
+      featured: true,
+      year: "2023"
+    },
+    {
       title: "Spaceplan",
       subtitle: "Collaborative apartment layout planner",
       problem: "Roommates need a practical way to test furniture, compare competing layouts, and understand what will fit before purchasing or moving heavy pieces.",

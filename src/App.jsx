@@ -7,6 +7,7 @@ import About from './pages/About';
 import Contact from './pages/Contact';
 import Resume from './pages/Resume';
 import SpaceplanCaseStudy from './pages/SpaceplanCaseStudy';
+import RobotsUnderfootCaseStudy from './pages/RobotsUnderfootCaseStudy';
 
 function App() {
   return (
@@ -21,6 +22,7 @@ function App() {
             <Route path="/contact" element={<Contact />} />
             <Route path="/resume" element={<Resume />} />
             <Route path="/projects/spaceplan" element={<SpaceplanCaseStudy />} />
+            <Route path="/projects/robots-underfoot" element={<RobotsUnderfootCaseStudy />} />
           </Routes>
         </main>
         <Footer />

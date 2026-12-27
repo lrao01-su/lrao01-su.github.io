@@ -5,6 +5,17 @@ import ProjectShuffle from '../components/ProjectShuffle';
 function Home() {
   const featuredProjects = [
     {
+      title: "Robots Underfoot",
+      hook: "A VR testbed for people and robots sharing physical space",
+      metric: "Unity + C#",
+      metricLabel: "research simulation",
+      description: "Built the Unity room and scripted robot navigation for a Cornell Tech team project exploring human movement during a repeatable shared-space task.",
+      technologies: ["Unity", "C#", "VR", "Simulation"],
+      relevance: ["Research Engineering", "Human Factors"],
+      caseStudy: "#/projects/robots-underfoot",
+      linkLabel: "View case study",
+    },
+    {
       title: "NYC Subway Analysis",
       hook: "Real-time transit feed pipeline for the busiest subway in North America",
       metric: "MTA GTFS-RT",
@@ -167,9 +178,9 @@ function Home() {
               </div>
 
               <div className="pt-2 border-t border-gray-100 dark:border-[#30363D]">
-                <a href={project.link || project.github} target="_blank" rel="noopener noreferrer"
+                <a href={project.caseStudy || project.link || project.github} target={project.caseStudy ? undefined : "_blank"} rel={project.caseStudy ? undefined : "noopener noreferrer"}
                   className="inline-flex items-center gap-1.5 text-sm text-[#FF5733] dark:text-[#FF6B47] hover:underline font-medium">
-                  {project.linkLabel || 'View on GitHub'} <FaExternalLinkAlt className="w-3 h-3" />
+                  {project.linkLabel || 'View on GitHub'} {project.caseStudy ? <FaArrowRight className="w-3 h-3" /> : <FaExternalLinkAlt className="w-3 h-3" />}
                 </a>
               </div>
             </div>
