@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="525" viewBox="0 0 1200 525" role="img" aria-labelledby="title desc">
+<title id="title">A shared-space interaction scenario</title><desc id="desc">A conceptual plan of a virtual room, with a route from a box to a target shelf crossing a robot waypoint route. A dotted circle represents the robot's proximity response.</desc>
+<defs>
+  <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#D7E0DD" stroke-width="1"/></pattern>
+  <marker id="human" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#FF5733"/></marker>
+  <marker id="robot" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#345F56"/></marker>
+</defs>
+<rect width="1200" height="525" fill="#E8EFED"/>
+<rect x="48" y="42" width="1104" height="441" rx="22" fill="#F8FAF9" stroke="#C2D2CD" stroke-width="2"/>
+<text x="78" y="88" font-family="system-ui,sans-serif" font-size="19" font-weight="700" fill="#345F56" letter-spacing="2">RESEARCH TESTBED · CONCEPTUAL DIAGRAM</text>
+<rect x="78" y="112" width="1044" height="285" rx="8" fill="url(#grid)" stroke="#A9BDB6" stroke-width="2"/>
+<rect x="108" y="180" width="118" height="128" rx="7" fill="#DEE8E4" stroke="#809E94" stroke-width="2"/>
+<rect x="137" y="195" width="55" height="42" fill="#EABF8D" stroke="#8B5E33" stroke-width="2"/>
+<path d="M137 209L192 209M165 195V237" stroke="#8B5E33" stroke-width="1.4"/>
+<text x="167" y="280" font-family="system-ui,sans-serif" font-size="23" text-anchor="middle" font-weight="700" fill="#233A33">Boxes</text>
+<rect x="946" y="180" width="142" height="128" rx="7" fill="#DEE8E4" stroke="#809E94" stroke-width="2"/>
+<path d="M955 224H1079M955 258H1079" stroke="#809E94" stroke-width="4"/>
+<rect x="963" y="228" width="50" height="25" fill="#EABF8D" stroke="#8B5E33" stroke-width="2"/>
+<text x="1017" y="328" font-family="system-ui,sans-serif" font-size="23" text-anchor="middle" font-weight="700" fill="#233A33">Target shelf</text>
+<path d="M255 242H924" fill="none" stroke="#FF5733" stroke-width="6" stroke-linecap="round" marker-end="url(#human)"/>
+<circle cx="400" cy="242" r="13" fill="#FF5733" stroke="#F8FAF9" stroke-width="4"/>
+<path d="M400 224V195M384 204L400 195L416 204M400 187V172" stroke="#FF5733" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="400" cy="158" r="9" fill="#FF5733"/>
+<circle cx="600" cy="242" r="76" fill="#7FB4A1" fill-opacity=".12" stroke="#345F56" stroke-dasharray="8 7" stroke-width="3"/>
+<path d="M600 367V139" fill="none" stroke="#345F56" stroke-dasharray="9 7" stroke-width="5" marker-end="url(#robot)"/>
+<circle cx="600" cy="350" r="8" fill="#345F56"/>
+<rect x="575" y="220" width="50" height="45" rx="11" fill="#345F56" stroke="#F8FAF9" stroke-width="3"/>
+<rect x="586" y="228" width="28" height="12" rx="3" fill="#A8D6C7"/><circle cx="588" cy="257" r="4" fill="#C7EADD"/><circle cx="612" cy="257" r="4" fill="#C7EADD"/>
+<text x="695" y="161" font-family="system-ui,sans-serif" font-size="19" fill="#345F56">Proximity response</text>
+<path d="M689 169L648 187" stroke="#345F56" stroke-width="2"/>
+<g font-family="system-ui,sans-serif" font-size="20" fill="#233A33"><path d="M84 445H136" stroke="#FF5733" stroke-width="5"/><text x="150" y="452">Human task route</text><path d="M420 445H472" stroke="#345F56" stroke-dasharray="8 6" stroke-width="5"/><text x="485" y="452">Robot waypoint route</text><text x="1120" y="452" text-anchor="end" font-size="17" fill="#61746F">Illustration, not study data</text></g>
+</svg>
